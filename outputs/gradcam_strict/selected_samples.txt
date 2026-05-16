@@ -1,0 +1,4 @@
+crack	img000257.jpg	layer=15	YOLOv8n:inside=0.4615,target=0.8519,peak_inside=True	PFDNet:inside=0.7245,target=0.7214,peak_inside=True
+finger	img000504.jpg	layer=15	YOLOv8n:inside=0.0592,target=0.7721,peak_inside=True	PFDNet:inside=0.0528,target=0.7823,peak_inside=True
+thick_line	img002376.jpg	layer=15	YOLOv8n:inside=0.0776,target=0.8870,peak_inside=True	PFDNet:inside=0.3223,target=0.8074,peak_inside=True
+horizontal_dislocation	img021220.jpg	layer=15	YOLOv8n:inside=0.5042,target=0.7416,peak_inside=True	PFDNet:inside=0.2646,target=0.7431,peak_inside=True
